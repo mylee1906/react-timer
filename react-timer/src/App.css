@@ -1,0 +1,43 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 60px;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.timer {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.splits {
+  margin-top: 20px;
+}
+
+.split-item {
+  margin: 5px 0;
+  font-size: 18px;
+}
